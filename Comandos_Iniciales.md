@@ -41,7 +41,8 @@ console.log(myName())`
  {{ tasks() | json }}
 </code>
 </pre>`
-
+# Condicionales
+* Las consicionales son case sensitive, es decir, el valor debe coincidir exactamente con el que yo estoy buscando.
 
 
 
