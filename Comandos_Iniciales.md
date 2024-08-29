@@ -18,9 +18,21 @@ ng i @angular/cli
 # Eventos
 * Evento Click, al momento de ejecutar un boton.
 * Evento doble click (dbclick).
-* Evento change, captura lo que se esta digitando en un input (Estos cambios no se realizan en un realtime), esto se ejecuta una vez realiza un desenfoque.
+* Evento change, captura lo que se esta digitando en un input (Estos cambios no se realizan en un realtime), esto se ejecuta una vez realiza un desenfoque en otra parte de la pantalla.
 * Evento keydown, cuando se acciona cualquier tipo de letra.
-
+* Evento (keydown atajos (shift + t)), acciona un evento cuando digito la convinacion de teclado, en este caso el shift + t.
+# Render de Angular
+* Es un arbol(Down) de elementos de Padre e Hijo
+* Zone Js, lee eventos de angular.
+* Modelo signals, ya no recorre el arbol de angular, detecta unicamente el nodo donde se produjo el evento.
+* Anterior mente para nombrar una variable utilizabamos
+`let myName = 'Fernando'
+console.log(myname)`
+Este codigo esta basado en zone js, en el recorria todo el arbol para identificar donde se produjo el evento.
+* con sinals, para determinar el evento que se debe detonar se utiliza una funcion como:
+`const myName = signal('Fernando');
+console.log(myName())`
+ 
 
 
 
