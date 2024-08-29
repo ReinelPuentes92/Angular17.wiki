@@ -32,7 +32,8 @@ Este codigo esta basado en zone js, en el recorria todo el arbol para identifica
 * con sinals, para determinar el evento que se debe detonar se utiliza una funcion como:
 `const myName = signal('Fernando');
 console.log(myName())`
- 
+# Para agregar nuevas variables a un arreglos
+* UPDATE(): lo que se hace es => se recibe el estado actual del array, luego se crea un nuevo array donde se indica, [...(valores anteriores), nueva tarea], esto lo que permite es no mutar, si no crea un nuevo estado. Esto es conocido como el patron de estado.
 
 
 
