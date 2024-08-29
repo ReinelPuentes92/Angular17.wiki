@@ -35,7 +35,7 @@ console.log(myName())`
 # Para agregar nuevas variables a un arreglos
 * UPDATE(): lo que se hace es => se recibe el estado actual del array, luego se crea un nuevo array donde se indica, [...(valores anteriores), nueva tarea], esto lo que permite es no mutar, si no crea un nuevo estado. Esto es conocido como el patron de estado.
 # Render en angular
-* utilizando la etiqueta pre y agregando el pipe json, se logra ver dentro del render, lo que pasa con el objeto manipulado
+* utilizando la etiqueta pre y agregando el pipe json, se logra ver dentro del render, lo que pasa con el objeto manipulado.
 `<pre>
 <code>
  {{ tasks() | json }}
