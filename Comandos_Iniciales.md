@@ -40,8 +40,7 @@ console.log(myName())`
 <code>
  {{ tasks() | json }}
 </code>
-</pre>
-`
+</pre>`
 
 
 
